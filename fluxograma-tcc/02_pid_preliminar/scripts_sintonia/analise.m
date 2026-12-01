@@ -37,4 +37,3 @@ grid on;
 info_step = stepinfo(T);
 disp(info_step);
 
-% kd final 0.2

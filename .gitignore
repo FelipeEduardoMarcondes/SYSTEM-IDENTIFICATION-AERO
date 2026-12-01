@@ -48,4 +48,6 @@ novas_ref
 
 *.mp4
 *.ppsx
+*.pptx
+~$*
 *copia-video*
